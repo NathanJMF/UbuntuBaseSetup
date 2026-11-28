@@ -22,7 +22,7 @@ If Home Manager reports an existing extension directory at a managed path, move 
 | Area screenshots | Instant Area Screenshot revision `ab4a72ff77c31b56258e6588c3b375240bf37f4f` | Press Print Screen, drag an area, and release to capture it. |
 | Resource Monitor | UbuntuResourceMonitor (see the [installer](../install-resources)) | Custom hardware views, textured process tables, and grayscale icon. Open from the taskbar menu or press Ctrl+Shift+Esc. |
 | Chromium | Ubuntu Chromium Snap and bundled Video Playback Speed revision `93c7e7e47e6d8c5a2e2a2a669de2997982a0458a` | Files and Chromium are pinned in that order. Launch Chromium from the taskbar or app menu to load the bundled extension. |
-| Password management | KeePassXC Snap and KeePassXCAgentAccess (see the [installer](../install-desktop-apps)) | Installs both KeePassXC and Keeper. Keeper installs its agent skill and launcher. |
+| Password management | KeePassXC Snap and Keeper (see the [installer](../install-desktop-apps)) | Installs both KeePassXC and Keeper. Keeper installs its agent skill and launcher. |
 | ChatGPT Desktop | OpenAI’s signed APT repository | Installs the official `chatgpt` Debian package on amd64. |
 | Additional desktop apps | Bitwarden Snap and checksum-verified vendor installers | Installs Bitwarden, PIA and Antigravity desktop. Removes Firefox while retaining user data. |
 | PyCharm Community | [JetBrains’ Community Snap](https://snapcraft.io/pycharm-community) | Installs `pycharm-community` from its stable channel. |
